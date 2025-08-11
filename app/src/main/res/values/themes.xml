@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme using Material3 -->
+    <style name="Base.Theme.EvePlan" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/teal_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary color for accents -->
+        <item name="colorSecondary">@color/amber_500</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Background colors -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorSurface">@color/white</item>
+
+        <!-- Typography -->
+    </style>
+
+    <style name="Theme.EvePlan" parent="Base.Theme.EvePlan" />
+
+    <color name="teal_700">#24F8CE</color>
+    <color name="amber_500">#F1D416</color>
+    <color name="background">#BB92EE</color>
+</resources>
